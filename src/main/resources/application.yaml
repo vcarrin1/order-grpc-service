@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: order-grpc-service
+
+grpc:
+  server:
+    port: 50052
